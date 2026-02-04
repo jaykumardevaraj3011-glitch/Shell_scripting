@@ -1,0 +1,9 @@
+#!/bin/bash
+# create a directory
+mkdir jay
+# create 2 files and add some content to it
+cd jay
+for i in {1..2}
+do
+        echo "this file name is $i" > file_$i.txt
+done
